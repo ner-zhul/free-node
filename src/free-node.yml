@@ -1,5 +1,5 @@
 proxies:
-  - name: 🇺🇸 United States [TG]
+  - name: 🇺🇸 United States [GH:barry-far/V2ray-config]
     type: vless
     server: 47.253.226.114
     port: 443
@@ -11,18 +11,18 @@ proxies:
     reality-opts:
       public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
     client-fingerprint: chrome
-  - name: 🇫🇮 Finland/Helsinki [GH:barry-far/V2ray-config]
+  - name: 🇺🇸 United States/New York [GH:barry-far/V2ray-config]
     type: vless
-    server: 77.83.247.149
+    server: 45.144.112.55
     port: 443
-    uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
+    uuid: d65cc14c-f53f-4fe2-b262-97856601319c
     udp: true
     flow: xtls-rprx-vision
     tls: true
-    servername: www.cloudflare.com
+    servername: yahoo.com
     reality-opts:
-      public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
-      short-id: 1b430b2d
+      public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+      short-id: c39cc7310a
     client-fingerprint: chrome
   - name: 🇺🇸 United States/Chicago [GH:barry-far/V2ray-config]
     type: vless
@@ -63,31 +63,19 @@ proxies:
       public-key: IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk
       short-id: f79125b987dc2e81
     client-fingerprint: chrome
-  - name: 🇳🇱 The Netherlands/Amsterdam [GH:barry-far/V2ray-config]
+  - name: 🇩🇪 Germany/Düsseldorf [GH:barry-far/V2ray-config]
     type: vless
-    server: 66.248.205.34
+    server: 82.118.19.153
     port: 443
-    uuid: 97e864de-1ea1-4b12-8196-f9c98c56d2b2
-    udp: true
-    tls: true
-    servername: www.cloudflare.com
-    reality-opts:
-      public-key: ubwwgSSyLXMbD4Qq9EVDcekBJTa4FjqNWEaBbZ4M23o
-      short-id: bd35a069790bc427
-    client-fingerprint: chrome
-  - name: 🇨🇭 Switzerland/Zurich [TG]
-    type: vless
-    server: 178.83.209.106
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    uuid: adcaa148-7c66-4282-a81a-99ec8afa029d
     udp: true
     flow: xtls-rprx-vision
     tls: true
-    servername: cloudflare.com
+    servername: www.cloudflare.com
     reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    client-fingerprint: random
+      public-key: Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE
+      short-id: 670ed9f350bd8ee0
+    client-fingerprint: chrome
   - name: 🇺🇸 United States/Los Angeles [GH:ripaojiedian/freenode]
     type: vless
     server: 172.233.129.172
@@ -105,58 +93,70 @@ proxies:
       path: /ws
       headers:
         Host: itunes.apple.com
-  - name: 🇺🇸 United States/Orem [GH:ermaozi/get_subscribe]
+  - name: 🇺🇸 United States/Ashburn [GH:barry-far/V2ray-config]
     type: vless
-    server: 2.27.197.1
+    server: 140.174.186.5
     port: 443
-    uuid: 3835ddf1-0858-47f9-9bf4-38e6b9db5aa2
+    uuid: 80183e62-bbbf-44bc-bf61-b668f0e4bbb4
     udp: true
     tls: true
-    servername: 1.1.1.1
+    servername: www.cloudflare.com
     reality-opts:
-      public-key: fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI
-      short-id: db04ce8bdb8900f1
-    client-fingerprint: firefox
-  - name: 🇳🇱 The Netherlands/Kerkrade [TG]
-    type: vless
-    server: 164.37.224.51
-    port: 443
-    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-    udp: true
-    tls: true
-    servername: 5d0319t.nl7.h1clayd.click
-    reality-opts:
-      public-key: l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs
-      short-id: 361d0dd59c70516f
+      public-key: q02Pca5OGdTkcpCAKds1EjHX49pnnDABufY5vbdRJ2U
+      short-id: f26d7bf37d722479
     client-fingerprint: chrome
-  - name: 🇺🇸 United States/Chicago [TG]
+  - name: 🇺🇸 United States/Los Angeles [TG]
     type: vless
-    server: 67.220.73.204
-    port: 16016
-    uuid: 814bd064-544d-4255-a070-5705c03f6da9
+    server: 179.254.94.184
+    port: 443
+    uuid: 2f12e5b5-6ce7-47ab-88b9-6110c1a3fc60
     udp: true
     flow: xtls-rprx-vision
     tls: true
-    servername: www.apple.com
+    servername: www.bing.com
     reality-opts:
-      public-key: k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0
-      short-id: 48050fab
-    client-fingerprint: chrome
-  - name: 🇩🇪 Germany/Frankfurt am Main [GH:MatinGhanbari/v2ray-conf]
+      public-key: q49v36UVMNsNION3nn-cQU6_8VwgM_psm1s5z7XVaWc
+      short-id: e6052385636f0700
+    client-fingerprint: random
+  - name: "🇺🇸 United States/Los Angeles [TG] #2"
     type: vless
-    server: 77.221.157.45
+    server: 195.123.240.202
     port: 443
-    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    uuid: 4bd9a50d-204f-4df6-a8a8-120f4c4d0e61
     udp: true
+    flow: xtls-rprx-vision
     tls: true
-    servername: 961ec0g.nl13.h1clayd.click
+    servername: www.ubuntu.com
     reality-opts:
-      public-key: xn7KVKS5MOnsFrYrEeRS04JssBCOxh12rxegaDFyGkA
-      short-id: 6d289ff0f47c0aac
+      public-key: aHhylDmJKn--tWe46ToBKG37oQcAIkK1LEqMUv271ls
+      short-id: b62a206e928f79e5
     client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: 7d5abcd7d8a1
+  - name: 🇺🇸 United States/San Francisco [TG]
+    type: vless
+    server: 176.116.34.7
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    udp: true
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    client-fingerprint: firefox
+  - name: 🇳🇱 The Netherlands/Amsterdam [TG]
+    type: vless
+    server: 185.112.59.226
+    port: 443
+    uuid: 6767f87f-47d7-44de-bffd-ca7e44fb6cc8
+    udp: true
+    flow: xtls-rprx-vision
+    tls: true
+    servername: www.amazon.com
+    reality-opts:
+      public-key: BwYEsOceGvFRp4Cqbc2gHYGSeqbohltSc0oIhUJBw0g
+      short-id: d823f610fcf74b22
+    client-fingerprint: safari
   - name: 🇫🇷 France/Paris [TG]
     type: vless
     server: 79.127.169.139
@@ -170,48 +170,7 @@ proxies:
       public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
       short-id: d4b7e8c1a9f2b3e5
     client-fingerprint: chrome
-  - name: "🇳🇱 The Netherlands/Kerkrade [TG] #2"
-    type: vless
-    server: 195.206.235.240
-    port: 443
-    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-    udp: true
-    tls: true
-    servername: 15b171g.nl7.h1clayd.click
-    reality-opts:
-      public-key: zbz--PMjcIC4Ggr3j-ibDf0fzXRTj0lM_HzjPJyMkVE
-      short-id: 50a749f0eccb628c
-    client-fingerprint: chrome
-    network: grpc
-    grpc-opts:
-      grpc-service-name: 5b79e8a94241
-  - name: 🌍 Serbia [TG]
-    type: vless
-    server: 87.86.210.16
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    udp: true
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    client-fingerprint: random
   - name: "🇫🇷 France/Paris [TG] #2"
-    type: vless
-    server: leviko-fr0879.shopingggg.ir
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    udp: true
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    client-fingerprint: random
-  - name: "🇫🇷 France/Paris [TG] #3"
     type: vless
     server: 178.92.58.34
     port: 52014
@@ -224,137 +183,7 @@ proxies:
       public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
       short-id: d4b7e8c1a9f2b3e5
     client-fingerprint: firefox
-  - name: "🇩🇪 Germany/Frankfurt am Main [GH:MatinGhanbari/v2ray-conf] #2"
-    type: vless
-    server: 64.204.147.16
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    udp: true
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    client-fingerprint: chrome
-  - name: "🇨🇭 Switzerland/Zurich [TG] #2"
-    type: vless
-    server: 178.83.209.34
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    udp: true
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    client-fingerprint: chrome
-  - name: 🇺🇸 United States/San Francisco [TG]
-    type: vless
-    server: 104.25.140.242
-    port: 443
-    uuid: ccf77c73-e06f-4bca-8fa7-08806ada8360
-    udp: true
-    tls: true
-    servername: micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev
-    network: ws
-    ws-opts:
-      path: /ef76a487a3a6a1fb
-      headers:
-        Host: micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev
-  - name: 🇩🇪 Germany/Frankfurt am Main [TG]
-    type: vless
-    server: 64.204.147.115
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    udp: true
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    client-fingerprint: random
-  - name: "🇩🇪 Germany/Frankfurt am Main [TG] #2"
-    type: vless
-    server: 64.204.147.151
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    udp: true
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    client-fingerprint: random
-  - name: 🇬🇧 United Kingdom [GH:MatinGhanbari/v2ray-conf]
-    type: vless
-    server: 82.153.62.16
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    udp: true
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    client-fingerprint: chrome
-  - name: "🇺🇸 United States/San Francisco [TG] #2"
-    type: vless
-    server: 176.116.34.7
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    udp: true
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    client-fingerprint: firefox
-  - name: 🇪🇸 Spain/Madrid [GH:MatinGhanbari/v2ray-conf]
-    type: vless
-    server: 80.174.120.7
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    udp: true
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    client-fingerprint: random
-  - name: 🇩🇪 Germany [TG]
-    type: vless
-    server: 217.216.246.7
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    udp: true
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    client-fingerprint: chrome
-  - name: 🇧🇪 Belgium/Brussels [TG]
-    type: vless
-    server: 82.152.192.44
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    udp: true
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    client-fingerprint: random
-  - name: 🇳🇱 The Netherlands/Amsterdam [TG]
+  - name: "🇳🇱 The Netherlands/Amsterdam [TG] #2"
     type: vless
     server: 95.155.131.169
     port: 52014
@@ -367,87 +196,22 @@ proxies:
       public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
       short-id: d4b7e8c1a9f2b3e5
     client-fingerprint: chrome
-  - name: "🇳🇱 The Netherlands/Amsterdam [TG] #2"
+  - name: "🇺🇸 United States/San Francisco [TG] #2"
     type: vless
-    server: 217.217.212.34
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    server: 104.25.140.242
+    port: 443
+    uuid: ccf77c73-e06f-4bca-8fa7-08806ada8360
     udp: true
-    flow: xtls-rprx-vision
     tls: true
-    servername: cloudflare.com
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    client-fingerprint: chrome
-  - name: 🇺🇸 United States/Miami [TG]
-    type: vless
-    server: 38.91.107.244
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    udp: true
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    client-fingerprint: random
-  - name: 🇺🇸 United States/Washington [TG]
-    type: vless
-    server: 38.86.135.143
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    udp: true
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    client-fingerprint: random
-  - name: 🇺🇸 United States/Washington [GH:MatinGhanbari/v2ray-conf]
-    type: vless
-    server: 38.86.135.168
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    udp: true
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    client-fingerprint: random
-  - name: "🇺🇸 United States/Washington [TG] #2"
-    type: vless
-    server: 23.154.136.150
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    udp: true
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    client-fingerprint: firefox
-  - name: 🇺🇸 United States/St Louis [GH:MatinGhanbari/v2ray-conf]
-    type: vless
-    server: 142.214.215.218
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    udp: true
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    client-fingerprint: chrome
+    servername: micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev
+    network: ws
+    ws-opts:
+      path: /ef76a487a3a6a1fb
+      headers:
+        Host: micro-svc-d2e6ee-gw.nova-a6e6d4.workers.dev
   - name: 🇺🇸 United States/New York [TG]
     type: vless
-    server: 169.197.141.101
+    server: 38.91.100.67
     port: 52014
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     udp: true
@@ -457,10 +221,10 @@ proxies:
     reality-opts:
       public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
       short-id: d4b7e8c1a9f2b3e5
-    client-fingerprint: chrome
-  - name: 🇫🇷 France [TG]
+    client-fingerprint: random
+  - name: "🇳🇱 The Netherlands/Amsterdam [TG] #3"
     type: vless
-    server: 162.19.82.57
+    server: 95.155.131.7
     port: 52014
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     udp: true
@@ -484,35 +248,9 @@ proxies:
       public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
       short-id: d4b7e8c1a9f2b3e5
     client-fingerprint: random
-  - name: 🇦🇹 Austria/Vienna [TG]
+  - name: "🇳🇱 The Netherlands/Amsterdam [TG] #4"
     type: vless
-    server: 154.47.19.44
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    udp: true
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    client-fingerprint: chrome
-  - name: 🇧🇪 Belgium/Brussels [GH:MatinGhanbari/v2ray-conf]
-    type: vless
-    server: 82.152.192.58
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    udp: true
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    client-fingerprint: firefox
-  - name: "🇬🇧 United Kingdom/City of London [TG] #2"
-    type: vless
-    server: 149.7.16.72
+    server: 95.155.131.61
     port: 52014
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     udp: true
@@ -523,9 +261,9 @@ proxies:
       public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
       short-id: d4b7e8c1a9f2b3e5
     client-fingerprint: random
-  - name: 🌍 Ukraine [GH:MatinGhanbari/v2ray-conf]
+  - name: 🌍 Iceland/Reykjavik [GH:MatinGhanbari/v2ray-conf]
     type: vless
-    server: 185.164.175.7
+    server: 158.173.199.7
     port: 52014
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     udp: true
@@ -535,89 +273,188 @@ proxies:
     reality-opts:
       public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
       short-id: d4b7e8c1a9f2b3e5
-    client-fingerprint: firefox
+    client-fingerprint: chrome
+  - name: 🇺🇸 United States/Newark [TG]
+    type: vless
+    server: 193.151.163.16
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    udp: true
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    client-fingerprint: chrome
+  - name: 🇺🇸 United States [TG]
+    type: vless
+    server: 69.33.238.34
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    udp: true
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    client-fingerprint: chrome
+  - name: 🇩🇪 Germany/Frankfurt am Main [TG]
+    type: vless
+    server: 185.176.204.16
+    port: 52014
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    udp: true
+    flow: xtls-rprx-vision
+    tls: true
+    servername: cloudflare.com
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    client-fingerprint: chrome
+  - name: 🇨🇦 Canada/Montreal [TG]
+    type: vless
+    server: aws21-d83b.ir-learn.com
+    port: 443
+    uuid: f08dd7d5-13d4-4bfa-9796-248feb4d1796
+    udp: true
+    tls: true
+    servername: aws21-d83b.ir-learn.com
+    network: ws
+    ws-opts:
+      path: /Cpanel/Api/Logs/key=42hmzzz2v1kyfm8bfyhl8vmo8g4969y3upt3qkqvxzbv7lots91lap980apo24b2
+      headers:
+        Host: aws21-d83b.ir-learn.com
+  - name: "🇺🇸 United States/Ashburn [TG] #2"
+    type: vless
+    server: 100.62.176.71
+    port: 443
+    uuid: 61d7b154-0477-475c-9a3c-bb5947ffad55
+    udp: true
+    tls: true
+    servername: aws26-31bb.ir-learn.com
+    network: ws
+    ws-opts:
+      path: /Cpanel/Api/Logs/key=liodfjh5z6sct8q5vtfstmyphcbpugn4luykgiyf4c9sah378e4egolt19xu3o5g
+      headers:
+        Host: aws26-31bb.ir-learn.com
   - name: "🇺🇸 United States/San Francisco [TG] #3"
-    type: vless
-    server: 104.16.219.230
+    type: trojan
+    server: www.wto.org
     port: 8443
-    uuid: 20b436fc-2c54-4248-b70d-14b8d6916d41
+    password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
     udp: true
-    tls: true
-    servername: worker3.harijo3330.workers.dev
-    network: ws
-    ws-opts:
-      path: /HGCmKaXbRNqpZqMv
-      headers:
-        Host: worker3.harijo3330.workers.dev
-  - name: 🇺🇸 United States/Columbus [TG]
-    type: vless
-    server: 3.19.178.72
-    port: 443
-    uuid: 57c405e5-814d-428a-b039-86c1d5a2ea36
-    udp: true
-    tls: true
-    servername: aws79-5734.ir-learn.com
-    network: ws
-    ws-opts:
-      path: /Cpanel/Api/Logs/key=dn0y3998efafvbtn02ldk0i10w876sl8wmb9w4ufthwcx1qv38cdrh2utbqzwpvh
-      headers:
-        Host: aws79-5734.ir-learn.com
-  - name: 🇺🇸 United States/San Jose [GH:barry-far/V2ray-config]
-    type: tuic
-    server: 198.247.70.193
-    port: 33556
-    uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35
-    password: alvin9999.com
-    udp: true
-    congestion-controller: cubic
-    alpn:
-      - h3
-  - name: 🇺🇸 United States/Phoenix [GH:SoliSpirit/v2ray-configs]
-    type: ss
-    server: 173.244.56.9
-    port: 443
-    password: shadowsocks
-    cipher: aes-128-gcm
-    udp: true
-  - name: 🇺🇸 United States/San Jose [TG]
-    type: vless
-    server: 152.67.255.223
-    port: 443
-    uuid: 21c3e20d-f0e2-4d6c-b489-bc8801686fed
-    udp: true
+    sni: jiangjc.pages.dev
+    skip-cert-verify: true
     network: ws
     ws-opts:
       path: /
       headers:
-        Host: 152.67.255.223
-  - name: "🇳🇱 The Netherlands/Amsterdam [GH:barry-far/V2ray-config] #2"
-    type: hysteria2
-    server: 172.239.237.61
-    port: 47751
-    password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+        Host: jiangjc.pages.dev
+  - name: 🇺🇸 United States/Reston [GH:barry-far/V2ray-config]
+    type: ss
+    server: 15.204.247.244
+    port: 443
+    password: pKEW8JPByTVTLtM
+    cipher: aes-256-gcm
     udp: true
-    sni: api.push.apple.com
-    skip-cert-verify: true
-  - name: 🇳🇱 The Netherlands/Amsterdam [GH:ermaozi/get_subscribe]
-    type: hysteria2
-    server: 172.233.38.91
-    port: 47751
-    password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+  - name: 🇬🇧 United Kingdom/Manchester [GH:barry-far/V2ray-config]
+    type: ss
+    server: 141.98.101.179
+    port: 443
+    password: shadowsocks
+    cipher: aes-128-gcm
     udp: true
-    sni: api.push.apple.com
-    skip-cert-verify: true
+  - name: 🇨🇭 Switzerland/Zurich [GH:SoliSpirit/v2ray-configs]
+    type: ss
+    server: 208.69.78.133
+    port: 443
+    password: ncIkubmoDGslAA
+    cipher: chacha20-ietf-poly1305
+    udp: true
+  - name: 🇬🇧 United Kingdom [GH:barry-far/V2ray-config]
+    type: ss
+    server: 82.38.31.162
+    port: 443
+    password: oZIoA69Q8yhcQV8ka3Pa3A
+    cipher: chacha20-ietf-poly1305
+    udp: true
+  - name: 🇬🇧 United Kingdom/Manchester [GH:SoliSpirit/v2ray-configs]
+    type: ss
+    server: 141.98.101.181
+    port: 443
+    password: shadowsocks
+    cipher: aes-128-gcm
+    udp: true
+  - name: 🇺🇸 United States/Phoenix [GH:barry-far/V2ray-config]
+    type: ss
+    server: 173.244.56.6
+    port: 443
+    password: shadowsocks
+    cipher: aes-128-gcm
+    udp: true
+  - name: "🇬🇧 United Kingdom/Manchester [GH:SoliSpirit/v2ray-configs] #2"
+    type: ss
+    server: 141.98.101.178
+    port: 443
+    password: shadowsocks
+    cipher: aes-128-gcm
+    udp: true
+  - name: 🇺🇸 United States/Staten Island [GH:barry-far/V2ray-config]
+    type: ss
+    server: 198.98.53.130
+    port: 443
+    password: eDfN7SODQceIOmIAbtJJtK
+    cipher: chacha20-ietf-poly1305
+    udp: true
   - name: 🇮🇪 Ireland/Dublin [GH:SoliSpirit/v2ray-configs]
     type: ss
-    server: 54.247.204.119
+    server: 3.250.129.76
     port: 443
-    password: HD5Ymi7yE8XPpG1WXEEyZyy/jLCQeVdwpNfCWbKN7rU=
+    password: WpKc4SE5TBuat1T8P+CXXyU9a8hDii+6LzyvoSt1x4M=
     cipher: 2022-blake3-chacha20-poly1305
     udp: true
-  - name: 🇮🇪 Ireland/Dublin [TG]
+  - name: 🇮🇪 Ireland/Dublin [GH:Pawdroid/Free-servers]
     type: ss
-    server: 3.252.124.215
+    server: 52.31.255.135
     port: 443
-    password: a032LgNyaZc3DlJDZDVI3a8E91kS8M815CYFv1Z+lJM=
+    password: N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU=
+    cipher: 2022-blake3-chacha20-poly1305
+    udp: true
+  - name: 🇫🇷 France/Paris [GH:SoliSpirit/v2ray-configs]
+    type: ss
+    server: 15.237.117.92
+    port: 443
+    password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+    cipher: 2022-blake3-chacha20-poly1305
+    udp: true
+  - name: 🇮🇪 Ireland/Dublin [GH:barry-far/V2ray-config]
+    type: ss
+    server: 34.241.106.94
+    port: 443
+    password: X3BKGcxUgHYKThDsyocjD2kSDROVnl2/RH69/uzLH58=
+    cipher: 2022-blake3-chacha20-poly1305
+    udp: true
+  - name: "🇮🇪 Ireland/Dublin [GH:SoliSpirit/v2ray-configs] #2"
+    type: ss
+    server: 34.243.27.88
+    port: 443
+    password: b30VZLo90J6k5yvdNrJEWuMEWLx7BieBt304aI9mTyo=
+    cipher: 2022-blake3-chacha20-poly1305
+    udp: true
+  - name: 🇩🇪 Germany/Frankfurt am Main [GH:SoliSpirit/v2ray-configs]
+    type: ss
+    server: 63.178.20.224
+    port: 443
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    cipher: 2022-blake3-chacha20-poly1305
+    udp: true
+  - name: "🇮🇪 Ireland/Dublin [GH:SoliSpirit/v2ray-configs] #3"
+    type: ss
+    server: 54.76.32.111
+    port: 443
+    password: KtRD2LIwyIZlklcLECcDOoyyI7fD5yhjMfwjyBa7WRo=
     cipher: 2022-blake3-chacha20-poly1305
     udp: true
   - name: SS-加拿大>英国-NF解锁英国地区非自制剧-ChatGPT-144.217.164.29:12000
@@ -934,19 +771,8 @@ proxies:
       path: /api/v1/graphql
       headers:
         HOST: cg1c14.waimaojd.com
-  - name: 🇦🇪 阿联酋 | ARE
-    server: 151.244.213.53
-    port: 1270
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    skip-cert-verify: true
-    servername: xmfhlpy.com
-    udp: true
-  - name: 🇧🇪 比利时 | BEL
-    server: 82.152.192.192
+  - name: 🇨🇭 瑞士 | CHE
+    server: 178.83.209.97
     port: 52014
     type: vless
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -958,155 +784,23 @@ proxies:
     servername: cloudflare.com
     client-fingerprint: random
     network: tcp
-    udp: true
-  - name: 🇧🇷 巴西 | BRA
-    server: 151.244.213.35
-    port: 1270
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    skip-cert-verify: true
-    servername: xmfhlpy.com
-    udp: true
-  - name: 🇧🇷 巴西 | BRA 2
-    server: 151.244.213.27
-    port: 19999
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: 🇧🇷 巴西 | BRA 3
-    server: 151.244.213.45
-    port: 19999
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: 🇧🇷 巴西 | BRA 4
-    server: 151.244.213.36
-    port: 19999
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: 🇧🇷 巴西 | BRA 5
-    server: 151.244.213.51
-    port: 11371
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    skip-cert-verify: true
-    servername: xmfhlpy.com
-    udp: true
-  - name: 🇧🇷 巴西 | BRA 6
-    server: 151.244.213.42
-    port: 11371
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    skip-cert-verify: true
-    servername: xmfhlpy.com
-    udp: true
-  - name: 🇧🇷 巴西 | BRA 7
-    server: 151.244.213.6
-    port: 11371
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    skip-cert-verify: true
-    servername: xmfhlpy.com
-    udp: true
-  - name: 🇧🇷 巴西 | BRA 8
-    server: 151.244.213.62
-    port: 1270
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    skip-cert-verify: true
-    servername: xmfhlpy.com
-    udp: true
-  - name: 🇧🇷 巴西 | BRA 9
-    server: 151.244.213.16
-    port: 52014
-    type: vless
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    tls: true
-    flow: xtls-rprx-vision
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-    servername: cloudflare.com
-    client-fingerprint: random
-    network: tcp
-    udp: true
-  - name: 🇧🇷 巴西 | BRA 10
-    server: 151.244.213.44
-    port: 1270
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    skip-cert-verify: true
-    servername: xmfhlpy.com
-    udp: true
-  - name: 🇧🇷 巴西 | BRA 11
-    server: 151.244.213.54
-    port: 19999
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: 🇧🇷 巴西 | BRA 12
-    server: 151.244.213.26
-    port: 1270
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    skip-cert-verify: true
-    servername: xmfhlpy.com
-    udp: true
   - name: 🇩🇪 德国 | DEU
-    server: r8.pythonmakemigreat.wiki
-    port: 8443
+    server: 196.240.6.128
+    port: 443
     type: vless
-    uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+    uuid: bc28780a-98a3-409f-9343-70bf2260f31e
     tls: true
-    reality-opts:
-      public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    servername: cdn.study.golangwikito.cfd
+    alpn:
+      - h2
+    servername: bc28780a.ferrin.uk
     client-fingerprint: firefox
     network: xhttp
     xhttp-opts:
-      path: /
-      host: cdn.study.golangwikito.cfd
-      mode: packet-up
-      x-padding-bytes: 100-500
+      path: /fi
+      host: bc28780a.ferrin.uk
+      mode: stream-one
     udp: true
   - name: 🇩🇪 德国 | DEU 2
-    server: 64.204.147.251
-    port: 1270
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    skip-cert-verify: true
-    servername: xmfhlpy.com
-    udp: true
-  - name: 🇩🇪 德国 | DEU 3
     server: r9.pythonmakemigreat.wiki
     port: 8443
     type: vless
@@ -1123,8 +817,8 @@ proxies:
       mode: packet-up
       x-padding-bytes: 100-500
     udp: true
-  - name: 🇩🇪 德国 | DEU 4
-    server: 151.242.31.170
+  - name: 🇩🇪 德国 | DEU 3
+    server: 151.242.31.125
     port: 1270
     type: vmess
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -1133,58 +827,79 @@ proxies:
     tls: true
     skip-cert-verify: true
     servername: xmfhlpy.com
+    udp: true
+  - name: 🇩🇪 德国 | DEU 4
+    server: grs3.camellora1.ir
+    port: 80
+    type: vless
+    uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
+    tls: false
+    encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
+    network: http
+    http-opts:
+      method: GET
+      path:
+        - /api/v1/stream
+      headers:
+        Host:
+          - tgju.org
     udp: true
   - name: 🇩🇪 德国 | DEU 5
-    server: 82.153.62.44
-    port: 1270
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    skip-cert-verify: true
-    servername: xmfhlpy.com
+    server: 35.180.134.33
+    port: 443
+    type: ss
+    cipher: 2022-blake3-chacha20-poly1305
+    password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
     udp: true
   - name: 🇩🇪 德国 | DEU 6
-    server: 64.204.147.161
-    port: 1270
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    skip-cert-verify: true
-    servername: xmfhlpy.com
+    server: 47.245.167.223
+    port: 443
+    type: ss
+    cipher: 2022-blake3-chacha20-poly1305
+    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
     udp: true
   - name: 🇩🇪 德国 | DEU 7
-    server: c2a3fcg.de27.hopnode.icu
+    server: 208.103.161.98
     port: 443
     type: vless
-    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    uuid: 4abc0bd1-3eac-4715-b248-c77418a0c8a1
     tls: true
-    reality-opts:
-      public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
-      short-id: 54a479e84023e8c0
-    servername: c2a3fcg.de27.hopnode.icu
+    alpn:
+      - h3
+      - h2
+      - http/1.1
+    encryption: mlkem768x25519plus.random.0rtt.100-111-1111.75-0-111.50-0-3333.mdSQTZfHpeJwWktn1pQYlqSNWCTFRAckkllAh7zAnzxxAEVlXVAw76ZANNeCc_GyNSaKiiYl_9yV8uNrBrg-9-hxoElTxsGj6ehJgsgNWXUApvF66shXkUy1lLec34PJRby5a_JQComUGyCLPPkNIUqaAsyprcF-48uX4KWWtde0HtGFaZjPSApTREWFcwak9yiuSTabdtVeB9BBaqDPXFBMuFg9cLmbNUmhfaGX6fl45YgTu6pT0lo7wrXJ6dom9JM6EipinBFOZ0lyxfXJl-WprPhCngrI78NPQnwVypi6bnWWpOyXnlF7fLIxSJZcvGRhYPNfaxi9yShPqdgI5YpCrNIBjnkjleMpDQehk0FUo7ys6Fd5FRCUlXIcmXVKMMFvy5dU4PBsP-TId5wzZ2Wjj_ae1EOg32w5nYRADyZQHZlIdlWxEhdYXjlsY7VKJ7yMjbEvs2p_XcyGQ8fCMVCu0ktcJhohd3Y18osaDpyVuVklvMW6SKwB2cNvnJYTF-YhcaF--7NZCOIpVAW6AnVGUlMj-5yMNETF_rtOeAhn1gjKhFGAUsEy1TIC2bZqqzacqIFnbzpKc8hF7UxnjiVnyRURpMVTUgGWOnMf53qCYsC7eve5X-Q8cryWYJhRWYrK42whamexghKx3opDIanDBva3qByu8EyZThCJlLFMyPrM7ceJB0d3S3TNXIByJhGYHiiKw6cykXACipjAfzwX1rbBA3w2oJAAswXPM4k9WEJw6ot8ORNJ-JBgQNa6juudQOMwaqGPatWrG7qEiPQChdEi2oBF73vJisyooxjJ-XFv-nRFNQDOiDSnaYEclkRpg7VQ8aFoUdKKsTJuDKV1z9ywJsUywdlRKARMmKpdXHM9ExYiGzQe8TuRfWzEx3EGxBByyjW4MdHFWFFjOVps4qrLj4M8JqtyWZpHr9GqO-qj-1rHfrap_pGqDdseHiqFdHC5AGiDctUcX0cUslO2yKYRPxnPq4dw6_jLeSJd0BqMgnlMHCY3dgywmytR-bmFLNknkSxxN9ySXXJxARaU5JWI1UpKX5PPiTzNzDi-OCeZmEsDZmFoJAEm9QM4vTdWFqeMOpOcCZypO3yMOyqBaHJKJaArU8RGTZLBqbMOgfpuj8vI7jySrTdWBXhjqzFNcnUEpkM3UgoS0WqfPsY-wCll5wu1-vmv3cm3TtqANMFT1DdQvoBdleKhIOUv5cBL5kx5aXcXVICsuHOU38xnrzFyBCgKurV6m7gInXimq2VsyahWrcpvZnd_Y7AfixVPxDmCbDcNQzRvCdKH1AOOHPmlL2i2EtJOsPusIRwa2gW0dwiYaNq8GjabugXIGMNE39wcSKRa7gQaTaQZsEqnwlbBvVDO9RBggKhY2Uiqpcoz7inFJtRveaooStqd_JRzVuVy28PKzjY0HzGVlCOK2mQCevKaPaUdV6DJyNhKMppj8RW_lXQv-ox7ZhpDWesv7zzOJKsfYYyz9HFNDuKUuQFwCcadswAXJ5oIiXFkHCeUFaOZ4HmXkwevWQCWZBJOVqDC7UBqkrxJJTBwNhZk7cLBxbpeVlzhqfJu8Pg
+    servername: static.zeduium.com
     client-fingerprint: firefox
-    network: grpc
-    grpc-opts:
-      grpc-mode: gun
-      grpc-service-name: 7b9452553f64
+    network: xhttp
+    xhttp-opts:
+      path: /assets/v3/k9Tq4mZx7Lp2
+      mode: auto
+      uplink-http-method: POST
+      x-padding-bytes: 30-950
+      x-padding-key: stream-id
+      x-padding-method: tokenish
+      x-padding-obfs-mode: true
+      x-padding-placement: query
     udp: true
   - name: 🇩🇪 德国 | DEU 8
-    server: 64.204.147.53
-    port: 1270
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
+    server: zhenti.zalize.com
+    port: 443
+    type: vless
+    uuid: 97ff65fa-ce80-42ed-b546-1514829c4ce1
     tls: true
-    skip-cert-verify: true
-    servername: xmfhlpy.com
+    encryption: mlkem768x25519plus.native.0rtt.L5jXw-7wN-AfP8yL2ZAcXrjC-ExaHJuPnOB6Q2p6BTg
+    servername: ded1.ircdn.lat
+    client-fingerprint: firefox
+    network: ws
+    ws-opts:
+      path: /30262/api
+      headers:
+        Host: ded1.ircdn.lat
+      v2ray-http-upgrade: true
     udp: true
   - name: 🇩🇪 德国 | DEU 9
-    server: 151.242.31.62
+    server: 64.204.147.233
     port: 1270
     type: vmess
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -1195,7 +910,7 @@ proxies:
     servername: xmfhlpy.com
     udp: true
   - name: 🇩🇪 德国 | DEU 10
-    server: 64.204.147.89
+    server: 64.204.147.98
     port: 1270
     type: vmess
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -1206,44 +921,105 @@ proxies:
     servername: xmfhlpy.com
     udp: true
   - name: 🇩🇪 德国 | DEU 11
-    server: ab9f61x.de27.hopnode.icu
+    server: 45.92.160.85
+    port: 8443
+    type: hysteria2
+    password: 1Bao3iudBk7TXRea
+    auth: 1Bao3iudBk7TXRea
+    sni: ru4-selfsni-node.nekopass.ru
+    skip-cert-verify: true
+    alpn:
+      - h3
+  - name: 🇩🇪 德国 | DEU 12
+    server: 64.204.147.134
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: true
+    servername: xmfhlpy.com
+    udp: true
+  - name: 🇩🇪 德国 | DEU 13
+    server: 43.114.187.182
+    port: 443
+    type: ss
+    cipher: 2022-blake3-chacha20-poly1305
+    password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
+    udp: true
+  - name: 🇩🇪 德国 | DEU 14
+    server: 64.204.147.80
+    port: 1270
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: true
+    servername: xmfhlpy.com
+    udp: true
+  - name: 🇩🇪 德国 | DEU 15
+    server: 196.240.5.36
     port: 443
     type: vless
-    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    uuid: 3617be38-4e8f-4f46-bbc1-4e262c562653
     tls: true
-    reality-opts:
-      public-key: dUaGw_Y9L3CegLxlRNaOZfzWM5hOCxCfDUthiBAjb2s
-      short-id: e7679b0c4e887974
-    servername: ab9f61x.de27.hopnode.icu
+    alpn:
+      - h2
+    servername: 3617be38.ferrin.uk
     client-fingerprint: firefox
     network: xhttp
     xhttp-opts:
-      path: /cc16e528cd9d
-      host: ab9f61x.de27.hopnode.icu
-      mode: auto
+      path: /fi
+      mode: stream-one
     udp: true
-  - name: 🇩🇪 德国 | DEU 12
-    server: 167.17.33.127
-    port: 28206
+  - name: 🇩🇪 德国 | DEU 16
+    server: de2.lalibobi.online
+    port: 443
     type: vless
-    uuid: 5fd8c900-a346-4582-847a-df94dd5ed495
+    uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
     tls: true
+    flow: xtls-rprx-vision
     reality-opts:
-      public-key: hcAveolDRjYkLmBcy8Z98JP6j5QkT3hDbE_P_UCQUB4
-      short-id: e4dc6b92cfba9bb9
-    servername: www.cloudflare.com
-    client-fingerprint: chrome
-    network: http
-    http-opts:
-      method: GET
-      path:
-        - /
-      headers:
-        Host:
-          - www.cloudflare.com
+      public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
+      short-id: 569eb4ca6edbd45f
+    servername: rheinmode.rtxownerez.com
+    client-fingerprint: firefox
+    network: tcp
     udp: true
-  - name: 🇩🇪 德国 | DEU 13
-    server: 64.204.147.232
+  - name: 🇪🇸 西班牙 | ESP
+    server: 151.247.78.6
+    port: 11371
+    type: vmess
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: true
+    servername: xmfhlpy.com
+  - name: 🇫🇷 法国 | FRA
+    server: 38.109.228.149
+    port: 19999
+    type: ss
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+  - name: 🇫🇷 法国 | FRA 2
+    server: 62.210.70.191
+    port: 33221
+    type: hysteria
+    auth_str: dongtaiwang.com
+    auth-str: dongtaiwang.com
+    up: 11
+    down: 55
+    protocol: udp
+    skip-cert-verify: true
+    alpn:
+      - h3
+    udp: true
+  - name: 🇫🇷 法国 | FRA 3
+    server: 38.109.228.149
     port: 52014
     type: vless
     uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -1256,56 +1032,96 @@ proxies:
     client-fingerprint: random
     network: tcp
     udp: true
-  - name: 🇩🇪 德国 | DEU 14
-    server: 3.70.112.17
-    port: 443
-    type: ss
-    cipher: 2022-blake3-chacha20-poly1305
-    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-    udp: true
-  - name: 🇩🇪 德国 | DEU 15
-    server: 64.204.147.216
-    port: 19999
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: 🇩🇪 德国 | DEU 16
-    server: 82.153.62.145
-    port: 19999
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: 🇩🇪 德国 | DEU 17
-    server: 185.184.128.1
-    port: 22
-    type: ss
-    cipher: chacha20-ietf-poly1305
-    password: YxcLKKJQXxQYojaF
-    udp: true
-  - name: 🇩🇪 德国 | DEU 18
-    server: 82.153.62.181
-    port: 19999
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: 🇪🇪 爱沙尼亚 | EST
-    server: 132.243.65.76
-    port: 8443
+  - name: 🇬🇧 英国 | GBR
+    server: 179.253.95.154
+    port: 2053
     type: vless
-    uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+    uuid: 786a8581-f9a3-4511-826f-8de315de4e52
     tls: true
-    servername: ee2.relaysurf.icu
+    alpn:
+      - h2
+    servername: streamlive.portal-guard.com
+    client-fingerprint: chrome
+    network: xhttp
+    xhttp-opts:
+      path: /assets/stream-7e92c4/
+      host: streamlive.portal-guard.com
+      mode: auto
+    udp: true
+  - name: 🇬🇧 英国 | GBR 2
+    server: 179.253.95.137
+    port: 2053
+    type: vless
+    uuid: 786a8581-f9a3-4511-826f-8de315de4e52
+    tls: true
+    servername: streamlive.portal-guard.com
+    client-fingerprint: chrome
+    network: xhttp
+    xhttp-opts:
+      path: /assets/stream-7e92c4/
+      host: streamlive.portal-guard.com
+      mode: auto
+    udp: true
+  - name: 🇬🇧 英国 | GBR 3
+    server: 179.253.95.106
+    port: 2053
+    type: vless
+    uuid: 786a8581-f9a3-4511-826f-8de315de4e52
+    tls: true
+    servername: streamlive.portal-guard.com
+    client-fingerprint: chrome
+    network: xhttp
+    xhttp-opts:
+      path: /assets/stream-7e92c4/
+      host: streamlive.portal-guard.com
+      mode: auto
+    udp: true
+  - name: 🇬🇧 英国 | GBR 4
+    server: 179.253.95.188
+    port: 2053
+    type: vless
+    uuid: d78cfeb8-5286-4d0e-8fa8-96c0bd173a24
+    tls: true
+    alpn:
+      - h2
+    servername: streamlive.portal-guard.com
+    client-fingerprint: chrome
+    network: xhttp
+    xhttp-opts:
+      path: /assets/stream-7e92c4/
+      host: streamlive.portal-guard.com
+      mode: auto
+    udp: true
+  - name: 🇬🇧 英国 | GBR 5
+    server: 179.253.95.160
+    port: 2053
+    type: vless
+    uuid: 803f82ac-82e6-46e1-9eec-845324aa63c6
+    tls: true
+    servername: streamlive.portal-guard.com
+    client-fingerprint: chrome
+    network: xhttp
+    xhttp-opts:
+      path: /assets/stream-7e92c4/
+      host: streamlive.portal-guard.com
+      mode: auto
+    udp: true
+  - name: 🇬🇧 英国 | GBR 6
+    server: 179.253.95.160
+    port: 2053
+    type: vless
+    uuid: fbbdf872-2537-4cb3-bcf8-0b754789a7c2
+    tls: true
+    servername: streamlive.portal-guard.com
     client-fingerprint: firefox
     network: xhttp
     xhttp-opts:
-      path: /connect
-      mode: packet-up
+      path: /assets/stream-7e92c4/
+      host: streamlive.portal-guard.com
+      mode: auto
     udp: true
-  - name: 🇪🇸 西班牙 | ESP
-    server: 151.247.78.62
+  - name: 🇬🇧 英国 | GBR 7
+    server: 149.7.16.241
     port: 1270
     type: vmess
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -1315,150 +1131,123 @@ proxies:
     skip-cert-verify: true
     servername: xmfhlpy.com
     udp: true
-  - name: 🇫🇷 法国 | FRA
-    server: 82.38.129.56
-    port: 443
+  - name: 🇬🇧 英国 | GBR 8
+    server: 149.7.16.241
+    port: 52014
     type: vless
-    uuid: b6c542ad-45cc-48e9-90ff-ec8104be68b6
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     tls: true
-    packet-encoding: xudp
     flow: xtls-rprx-vision
     reality-opts:
-      public-key: 2IZ1e6dd9AxPmpCuQCSGkOGRcQgcqgVsodFRL8P6_Q4
-      short-id: ebd1708404ef1393
-    servername: www.ubuntu.com
-    client-fingerprint: chrome
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    servername: cloudflare.com
+    client-fingerprint: random
     network: tcp
     udp: true
-  - name: 🇫🇷 法国 | FRA 2
-    server: 62.210.70.191
-    port: 24667
-    type: hysteria
-    auth_str: dongtaiwang.com
-    auth-str: dongtaiwang.com
-    up: 11
-    down: 55
-    protocol: udp
-    skip-cert-verify: true
-    alpn:
-      - h3
-    udp: true
-  - name: 🇫🇷 法国 | FRA 3
-    server: 163.172.117.163
-    port: 36699
-    type: hysteria
-    auth_str: dongtaiwang.com
-    auth-str: dongtaiwang.com
-    up: 11
-    down: 55
-    protocol: udp
-    skip-cert-verify: true
-    alpn:
-      - h3
-  - name: 🇭🇰 香港 | HKG
-    server: 103.238.227.211
-    port: 21003
+  - name: 🇬🇧 英国 | GBR 9
+    server: 179.253.95.179
+    port: 2053
     type: vless
-    uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
+    uuid: d78cfeb8-5286-4d0e-8fa8-96c0bd173a24
     tls: true
-    reality-opts:
-      public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
-      short-id: eb9539689690d35c
-    servername: www.cloudflare.com
+    alpn:
+      - h2
+    servername: streamlive.portal-guard.com
     client-fingerprint: chrome
-    network: tcp
+    network: xhttp
+    xhttp-opts:
+      path: /assets/stream-7e92c4/
+      host: streamlive.portal-guard.com
+      mode: auto
+    udp: true
+  - name: 🇬🇧 英国 | GBR 10
+    server: 185.156.51.10
+    port: 3030
+    type: ss
+    cipher: chacha20-ietf-poly1305
+    password: Cq1eYw7bUou7Yyq5wKCTTVAKf15iH3gX
+    udp: true
+  - name: 🇭🇰 香港 | HKG
+    server: tool.toolfable.com
+    port: 443
+    type: vless
+    uuid: 9015df98-bede-40a9-a3ea-bd7b9973b48d
+    tls: true
+    alpn:
+      - http/1.1
+    servername: tool.toolfable.com
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /70079ed6b1a3
+      headers:
+        Host: tool.toolfable.com
     udp: true
   - name: 🇭🇰 香港 | HKG 2
-    server: 103.238.227.211
-    port: 21004
-    type: vless
-    uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
-    tls: true
-    reality-opts:
-      public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
-      short-id: 2f34703f16523c80
-    servername: www.cloudflare.com
-    client-fingerprint: chrome
-    network: tcp
+    server: 47.86.198.75
+    port: 80
+    type: vmess
+    uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
+    alterId: 0
+    cipher: auto
+    tls: false
+    alpn:
+      - ""
+    skip-cert-verify: true
+    network: ws
+    ws-opts:
+      path: /spn.html
+      headers:
+        Host: realname.chinatelecomhk.com
     udp: true
-  - name: 🇭🇰 香港 | HKG 3
-    server: 103.238.227.211
-    port: 21001
-    type: vless
-    uuid: 52d2187c-34e1-40fd-a6f5-0a74ff7d3e9a
-    tls: true
-    reality-opts:
-      public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
-      short-id: b6dfd5c750351c57
-    servername: www.cloudflare.com
-    client-fingerprint: chrome
-    network: tcp
-    udp: true
-  - name: 🇮🇱 以色列 | ISR
-    server: c3c488t.de27.hopnode.icu
+  - name: 🇮🇩 印尼 | IDN
+    server: 103.77.106.197
     port: 443
     type: vless
-    uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+    uuid: ca89d559-5459-4bce-8ace-dd46bc72c7e7
     tls: true
-    reality-opts:
-      public-key: Zk12GHYB5_2cNFgJuHRQCN_VGIZfO7qhBuPsRlabalg
-      short-id: 755b0495328ac861
-    servername: c3c488t.de27.hopnode.icu
-    client-fingerprint: chrome
-    network: tcp
-    udp: true
-  - name: 🇮🇳 印度 | IND
-    server: 217.217.250.170
-    port: 443
-    type: vless
-    uuid: 0fcaa241-ef61-41a2-89b8-55e8e668ead8
-    tls: true
-    packet-encoding: xudp
     flow: xtls-rprx-vision
     reality-opts:
-      public-key: wzyuVMzVnJzVqc-3JTjMNq_Rzpr4HnOTQmPofxuM_Ro
-      short-id: 79ce32eef8138ae8
+      public-key: mm8q031wZVhxgpgIGS7L59xgaTo6iaqWvUv6MbAx3RE
+      short-id: d89f9c220834f97d
     servername: www.ubuntu.com
     client-fingerprint: chrome
     network: tcp
     udp: true
   - name: 🇰🇿 哈萨克斯坦 | KAZ
-    server: 136.176.125.9
-    port: 19999
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-  - name: 🇰🇿 哈萨克斯坦 | KAZ 2
-    server: 136.176.125.8
-    port: 1270
+    server: 89.44.193.52
+    port: 443
     type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
     alterId: 0
     cipher: auto
     tls: true
+    alpn:
+      - ""
     skip-cert-verify: true
-    servername: xmfhlpy.com
-    udp: true
-  - name: 🇲🇽 墨西哥 | MEX
-    server: 151.242.20.26
-    port: 1270
-    type: vmess
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    skip-cert-verify: true
-    servername: xmfhlpy.com
-    udp: true
-  - name: 🇳🇬 尼日利亚 | NGA
-    server: 31.57.98.9
-    port: 19999
-    type: ss
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    servername: zhongya.glnyhlgc.com
+    network: ws
+    ws-opts:
+      path: /7788/secret
     udp: true
   - name: 🇳🇱 荷兰 | NLD
+    server: api.ferrin.uk
+    port: 443
+    type: vless
+    uuid: a7eb55b9-4309-4c82-a50b-913ea60afa58
+    tls: true
+    alpn:
+      - h2
+    servername: a7eb55b9.ferrin.uk
+    client-fingerprint: firefox
+    network: xhttp
+    xhttp-opts:
+      path: /
+      host: api.ferrin.uk
+      mode: auto
+    udp: true
+  - name: 🇳🇱 荷兰 | NLD 2
     server: 13.141.36.33
     port: 443
     type: vless
@@ -1475,20 +1264,53 @@ proxies:
       host: 80cb66x.nl13.h1clayd.click
       mode: auto
     udp: true
-  - name: 🇳🇱 荷兰 | NLD 2
-    server: 132.243.221.139
-    port: 8443
+  - name: 🇳🇱 荷兰 | NLD 3
+    server: neth.bloody-vpn.fun
+    port: 443
     type: vless
-    uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+    uuid: 2ac8e704-85c5-4253-9a49-669fa5a102f7
     tls: true
-    servername: nl2.relaysurf.icu
-    client-fingerprint: firefox
+    servername: neth.bloody-vpn.fun
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /vpn
+      headers:
+        Host: neth.bloody-vpn.fun
+    udp: true
+  - name: 🇳🇱 荷兰 | NLD 4
+    server: 164.37.224.249
+    port: 443
+    type: vless
+    uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+    tls: true
+    reality-opts:
+      public-key: jhVdP7NFUaEXGfrmOqJlMCHTvqn3fymbzPfPT6NO4i0
+      short-id: f72d4a2c7cbbacb1
+    servername: 80cb66x.nl13.h1clayd.click
+    client-fingerprint: qq
     network: xhttp
     xhttp-opts:
-      path: /connect
-      mode: packet-up
+      path: /d610f026b146
+      host: 80cb66x.nl13.h1clayd.click
+      mode: auto
     udp: true
-  - name: 🇳🇱 荷兰 | NLD 3
+  - name: 🇳🇱 荷兰 | NLD 5
+    server: 172.233.38.94
+    port: 47751
+    type: hysteria2
+    password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+    auth: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
+    sni: api.push.apple.com
+    up: 100
+    down: 200
+    skip-cert-verify: true
+    alpn:
+      - h3
+    obfs: salamander
+    obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
+    udp: true
+  - name: 🇳🇱 荷兰 | NLD 6
     server: 79.182.39.16
     port: 443
     type: vless
@@ -1505,119 +1327,74 @@ proxies:
       host: e60833x.nl7.h1clayd.click
       mode: auto
     udp: true
-  - name: 🇵🇱 波兰 | POL
-    server: 79.182.72.100
+  - name: 🇳🇱 荷兰 | NLD 7
+    server: speedtest.velaroorts.ir
     port: 443
     type: vless
-    uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+    uuid: 91354a25-a7d5-4e9e-a8b1-7dcefe17d148
     tls: true
-    reality-opts:
-      public-key: H4v527IkwSBPHiYJ_X4MNt6hBM4OZ1PF8WYoX_9GEQ8
-      short-id: c03a3603d7c73b68
-    servername: 5852aax.pl7.fernpath.top
+    alpn:
+      - h2
+    servername: speedtest.velaroorts.ir
     client-fingerprint: firefox
     network: xhttp
     xhttp-opts:
-      path: /6f05d6ead046
-      host: 5852aax.pl7.fernpath.top
-      mode: auto
+      path: /tulip
+      host: speedtest.velaroorts.ir
+      mode: stream-one
+      no-grpc-header: true
+      x-padding-bytes: 100-1000
     udp: true
-  - name: 🇵🇱 波兰 | POL 2
-    server: 82.41.188.145
+  - name: 🇷🇺 俄罗斯 | RUS
+    server: 104.171.135.229
     port: 443
     type: vless
-    uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+    uuid: Fluffy_VPN-Oth8rOq3
     tls: true
+    flow: xtls-rprx-vision
     reality-opts:
-      public-key: H4v527IkwSBPHiYJ_X4MNt6hBM4OZ1PF8WYoX_9GEQ8
-      short-id: c03a3603d7c73b68
-    servername: 5852aax.pl7.fernpath.top
-    client-fingerprint: chrome
-    network: xhttp
-    xhttp-opts:
-      path: /6f05d6ead046
-      host: 5852aax.pl7.fernpath.top
-      mode: auto
-    udp: true
-  - name: 🇸🇪 瑞典 | SWE
-    server: 6d0d3ct.se5.h1clayd.shop
-    port: 443
-    type: vless
-    uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-    tls: true
-    reality-opts:
-      public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-      short-id: 5d790b096b251cd7
-    servername: 6d0d3ct.se5.h1clayd.shop
+      public-key: mpo4BIcoWiMXAQGt5a8IJ4MFkPJQyLC50dO_bXzC7z0
+    servername: absolute-disaster.org
     client-fingerprint: chrome
     network: tcp
     udp: true
-  - name: 🇸🇪 瑞典 | SWE 2
-    server: 153.56.231.178
+  - name: 🇸🇬 新加坡 | SGP
+    server: 138.2.102.168
+    port: 45119
+    type: vless
+    uuid: 61d839a8-2bc8-4739-a737-585d8fa38350
+    tls: false
+    packet-encoding: xudp
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: 138.2.102.168
+    udp: true
+  - name: 🇸🇬 新加坡 | SGP 2
+    server: 13.212.57.108
+    port: 443
+    type: hysteria2
+    password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+    auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
+    fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
+    sni: www.bing.com
+    skip-cert-verify: true
+  - name: 🇸🇬 新加坡 | SGP 3
+    server: of.interviewpig.xyz
     port: 443
     type: vless
-    uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+    uuid: 35d4f917-83ff-479e-97f1-a8c83778c33d
     tls: true
-    reality-opts:
-      public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-      short-id: 5d790b096b251cd7
-    servername: 6d0d3ct.se5.h1clayd.shop
+    alpn:
+      - h2
+      - http/1.1
+    flow: xtls-rprx-vision
+    servername: of.interviewpig.xyz
     client-fingerprint: chrome
     network: tcp
     udp: true
   - name: 🇺🇸 美国 | USA
-    server: 137.175.82.43
-    port: 25672
-    type: hysteria
-    auth_str: dongtaiwang.com
-    auth-str: dongtaiwang.com
-    up: 11
-    down: 55
-    protocol: udp
-    skip-cert-verify: true
-    alpn:
-      - h3
-    udp: true
-  - name: 🇺🇸 美国 | USA 2
-    server: 38.174.184.195
-    port: 25674
-    type: hysteria
-    auth_str: dongtaiwang.com
-    auth-str: dongtaiwang.com
-    up: 20
-    down: 20
-    protocol: udp
-    skip-cert-verify: true
-    alpn:
-      - h3
-    udp: true
-  - name: 🇺🇸 美国 | USA 3
-    server: 137.175.82.41
-    port: 25674
-    type: hysteria
-    auth_str: dongtaiwang.com
-    auth-str: dongtaiwang.com
-    up: 20
-    down: 20
-    protocol: udp
-    skip-cert-verify: true
-    alpn:
-      - h3
-    udp: true
-  - name: 🇺🇸 美国 | USA 4
-    server: 137.175.82.41
-    port: 45678
-    type: hysteria
-    auth_str: dongtaiwang.com
-    auth-str: dongtaiwang.com
-    up: 11
-    down: 55
-    protocol: udp
-    skip-cert-verify: true
-    alpn:
-      - h3
-    udp: true
-  - name: 🇺🇸 美国 | USA 5
     server: 38.174.184.194
     port: 20022
     type: hysteria
@@ -1630,53 +1407,144 @@ proxies:
     alpn:
       - h3
     udp: true
-  - name: 🇺🇸 美国 | USA 6
-    server: 49.51.39.148
-    port: 443
-    type: ss
-    cipher: chacha20-ietf-poly1305
-    password: LCvps-199-168-136-193-bak8443
+  - name: 🇺🇸 美国 | USA 2
+    server: 204.202.24.22
+    port: 35678
+    type: hysteria
+    auth_str: dongtaiwang.com
+    auth-str: dongtaiwang.com
+    up: 20
+    down: 20
+    protocol: udp
+    skip-cert-verify: true
+    alpn:
+      - h3
     udp: true
-  - name: 🇺🇸 美国 | USA 7
-    server: 137.175.82.44
-    port: 25673
+  - name: 🇺🇸 美国 | USA 3
+    server: 45.43.206.43
+    port: 52014
+    type: vless
+    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    tls: true
+    flow: xtls-rprx-vision
+    reality-opts:
+      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+      short-id: d4b7e8c1a9f2b3e5
+    servername: cloudflare.com
+    client-fingerprint: chrome
+    network: tcp
+    udp: true
+  - name: 🇺🇸 美国 | USA 4
+    server: 137.175.82.41
+    port: 25674
+    type: hysteria
+    auth_str: dongtaiwang.com
+    auth-str: dongtaiwang.com
+    up: 20
+    down: 20
+    protocol: udp
+    skip-cert-verify: true
+    alpn:
+      - h3
+    udp: true
+  - name: 🇺🇸 美国 | USA 5
+    server: 137.175.82.41
+    port: 25672
     type: hysteria
     auth_str: dongtaiwang.com
     auth-str: dongtaiwang.com
     up: 11
     down: 55
+    protocol: udp
+    skip-cert-verify: true
+    alpn:
+      - h3
+    udp: true
+  - name: 🇺🇸 美国 | USA 6
+    server: 151.101.21.242
+    port: 443
+    type: vless
+    uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+    tls: true
+    servername: imaginary-warren.video-streams.org
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /ws
+      headers:
+        Host: imaginary-warren.video-streams.org
+    udp: true
+  - name: 🇺🇸 美国 | USA 7
+    server: 137.175.82.43
+    port: 20022
+    type: hysteria
+    auth_str: dongtaiwang.com
+    auth-str: dongtaiwang.com
+    up: 20
+    down: 20
     protocol: udp
     skip-cert-verify: true
     alpn:
       - h3
     udp: true
   - name: 🇺🇸 美国 | USA 8
-    server: 137.175.82.41
-    port: 25673
-    type: hysteria
-    auth_str: dongtaiwang.com
-    auth-str: dongtaiwang.com
-    up: 10
-    down: 50
-    protocol: udp
-    skip-cert-verify: true
+    server: 69.63.214.118
+    port: 8880
+    type: vmess
+    uuid: ec2070f7-407a-4b6a-9241-6805539ef817
+    alterId: 0
+    cipher: auto
+    tls: false
     alpn:
-      - h3
+      - ""
+    skip-cert-verify: true
+    network: ws
+    ws-opts:
+      path: /ec2070f7-407a-4b6a-9241-6805539ef817-vm
+      headers:
+        Host: www.bing.com
     udp: true
   - name: 🇺🇸 美国 | USA 9
-    server: 38.6.222.131
-    port: 11008
+    server: 151.101.65.242
+    port: 443
+    type: vless
+    uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+    tls: true
+    servername: barbered-mattocks.video-streams.org
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /ws
+      headers:
+        Host: barbered-mattocks.video-streams.org
+    udp: true
+  - name: 🇺🇸 美国 | USA 10
+    server: 38.174.184.195
+    port: 25674
     type: hysteria
     auth_str: dongtaiwang.com
     auth-str: dongtaiwang.com
-    up: 11
-    down: 55
+    up: 20
+    down: 20
     protocol: udp
     skip-cert-verify: true
     alpn:
       - h3
     udp: true
-  - name: 🇺🇸 美国 | USA 10
+  - name: 🇺🇸 美国 | USA 11
+    server: 137.175.82.42
+    port: 20022
+    type: hysteria
+    auth_str: dongtaiwang.com
+    auth-str: dongtaiwang.com
+    up: 20
+    down: 20
+    protocol: udp
+    skip-cert-verify: true
+    alpn:
+      - h3
+    udp: true
+  - name: 🇺🇸 美国 | USA 12
     server: 137.175.82.41
     port: 25671
     type: hysteria
@@ -1689,9 +1557,65 @@ proxies:
     alpn:
       - h3
     udp: true
-  - name: 🇺🇸 美国 | USA 11
-    server: 137.175.82.43
-    port: 20022
+  - name: 🇺🇸 美国 | USA 13
+    server: 140.248.145.242
+    port: 443
+    type: vless
+    uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+    tls: true
+    alpn:
+      - http/1.1
+    servername: piracy-android.video-streams.org
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /ws
+      headers:
+        Host: piracy-android.video-streams.org
+    udp: true
+  - name: 🇺🇸 美国 | USA 14
+    server: 199.232.153.242
+    port: 443
+    type: vless
+    uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+    tls: true
+    servername: anecdotal-part.video-streams.org
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /ws
+      headers:
+        Host: anecdotal-part.video-streams.org
+    udp: true
+  - name: 🇺🇸 美国 | USA 15
+    server: 129.146.20.52
+    port: 52709
+    type: vless
+    uuid: 53f28446-c866-4e3a-ba8e-be9e888d90a8
+    tls: false
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: 129.146.20.52
+    udp: true
+  - name: 🇺🇸 美国 | USA 16
+    server: joyfuller-altruists.quick-cdn.net
+    port: 443
+    type: vless
+    uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+    tls: true
+    servername: joyfuller-altruists.quick-cdn.net
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /ws
+      headers:
+        Host: joyfuller-altruists.quick-cdn.net
+    udp: true
+  - name: 🇺🇸 美国 | USA 17
+    server: 204.202.24.21
+    port: 35678
     type: hysteria
     auth_str: dongtaiwang.com
     auth-str: dongtaiwang.com
@@ -1701,6 +1625,20 @@ proxies:
     skip-cert-verify: true
     alpn:
       - h3
+    udp: true
+  - name: 🇺🇸 美国 | USA 18
+    server: 188.114.97.6
+    port: 2083
+    type: vless
+    uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+    tls: true
+    servername: site.check-looks.space
+    client-fingerprint: chrome
+    network: ws
+    ws-opts:
+      path: /
+      headers:
+        Host: site.check-looks.space
     udp: true
   - cipher: aes-256-gcm
     name: nl|e1f5|puddincat07@Telegram
